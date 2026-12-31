@@ -1,4 +1,4 @@
-﻿using BLL;
+﻿using BLL.Interfaces;
 using Microsoft.AspNetCore.Mvc;
 using Model;
 
@@ -8,8 +8,8 @@ namespace quanlyhoctructuyen.Controllers;
 [Route("api/auth")]
 public class AuthController : ControllerBase
 {
-    private readonly AuthBLL _auth;
-    public AuthController(AuthBLL auth) => _auth = auth;
+    private readonly IUserBusiness _auth;
+    public AuthController(IUserBusiness auth) => _auth = auth;
 
     [HttpPost("register")]
     public IActionResult Register(RegisterRequest req) =>
