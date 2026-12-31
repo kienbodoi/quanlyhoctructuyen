@@ -37,5 +37,8 @@
         "ASPNETCORE_ENVIRONMENT": "Development"
       }
     }
+  },
+  "ConnectionStrings": {
+    "Default": "Server=.;Database=LMS;Trusted_Connection=True;TrustServerCertificate=True"
   }
 }
